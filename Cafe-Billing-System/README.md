@@ -21,72 +21,24 @@ Technologies Used
 - Loops
 - Conditional Statements
 
-Importing Libraries
-
-import tkinter as tk
-from tkinter import ttk, messagebox
-
 Menu
 
-The cafe menu is stored using a Python dictionary, where each item has its corresponding price.
+Item	Price
 
-menu = {
-    "Water": 30,
-    "Coffee": 49,
-    "Coke": 40,
-    "Fruit Juice": 29,
-    "Sandwich": 60,
-    "Pasta": 99,
-    "Noodles": 149,
-    "Pizza": 199
-}
+Water	₹30
+Coffee	₹49
+Coke	₹40
+Fruit Juice	₹29
+Sandwich	₹60
+Pasta	₹99
+Noodles	₹149
+Pizza	₹199
 
-Variables and Data Storage
-
-total = 0
-items = []
-
-Item Selection and Order Management
-
-The selected item is retrieved from the dropdown menu, checked against the dictionary, and added to the order list.
-
-item = combo.get()
-
-if item in menu:
-    total += menu[item]
-    items.append(item)
-
-Subtotal Calculation
-
-listbox.insert(
-    tk.END,
-    f"{item} - ₹{menu[item]}"
-)
-
-total_label.config(
-    text=f"Subtotal: ₹{total}"
-)
-
-GST and Final Bill Calculation
-
-The application calculates 18% GST and adds it to the subtotal to generate the final bill.
-
-gst = total * 0.18
-bill = total + gst
-
-Bill Generation
-
-The selected items are processed using a loop, and the final bill is displayed using a message box.
-
-for item in items:
-    bill_text += f"{item} - ₹{menu[item]}\n"
-
-messagebox.showinfo("Final Bill", bill_text)
 
 How to Run
 
 1. Install Python.
-2. Download "cafe_billing_project.py".
+2. Download cafe_billing_system.py.
 3. Open the file in VS Code.
 4. Run the program.
 
@@ -94,6 +46,9 @@ Learning Purpose
 
 This project was created to practise Python fundamentals and learn GUI development using Tkinter.
 
+
 ---
 
 Created as a Python practice project.
+
+This one is good but is doesn't has those code or python syntax...but the description it has is good...so don't convert everything in code or syntax....just the main python code parts
