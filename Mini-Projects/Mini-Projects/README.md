@@ -83,6 +83,6 @@ python Number_Guessing_Game.py
 
 The purpose of these programs is to strengthen fundamental Python concepts through hands-on practice.
 
-Every Python learner starts somewhere. These are simple beginner-level programs that almost everyone builds during their Python learning journey.
+**Every Python learner starts somewhere. These are simple beginner-level programs that almost everyone builds during their Python learning journey.**
 
 ---
