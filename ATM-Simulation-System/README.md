@@ -1,5 +1,5 @@
 
-# 🏦 MBI – Private Banking | ATM System
+# 🏦 MBI – ATM Simulation System
 
 ### A Beginner-Friendly Python GUI Project
 
